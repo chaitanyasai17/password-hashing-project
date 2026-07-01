@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+.env
+hashed_passwords.json
+sample_file.txt
